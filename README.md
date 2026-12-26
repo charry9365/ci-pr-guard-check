@@ -1,3 +1,3 @@
 # ci-pr-guard-check
 
-Usage note.
+Usage note (v2).
